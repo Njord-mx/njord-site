@@ -39,7 +39,16 @@ nav .wrap{display:flex;align-items:center;gap:28px;height:64px}
 .btn.ghost{background:transparent;border:1px solid #3a3a4a;color:var(--ink)}
 .btn.ghost:hover{border-color:var(--sky)}
 a:focus-visible,.btn:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+.brand,.btn{white-space:nowrap}
+.nav-btn .short{display:none}
 @media(max-width:760px){.links{display:none}}
+@media(max-width:480px){
+  nav .wrap{gap:12px;height:60px}
+  .brand{font-size:17px}
+  .nav-btn{min-height:40px;padding:0 16px}
+  .nav-btn .long{display:none}.nav-btn .short{display:inline}
+  .hero .cta .btn{flex:1 1 100%}
+}
 
 /* hero */
 .hero{background:linear-gradient(180deg,var(--bg) 0%,var(--deep) 100%);border-bottom:1px solid var(--line)}
@@ -48,7 +57,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--sky);outline-offset:3
 .hero .lead{margin-bottom:32px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .art{border-radius:20px;overflow:hidden;border:1px solid #1e2a55;aspect-ratio:6/5}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{aspect-ratio:16/10}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{aspect-ratio:4/3}}
 
 /* owners */
 .split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px)}
@@ -119,7 +128,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       <a href="#approach">Our approach</a>
       <a href="#about">About</a>
     </div>
-    <a class="btn" href="#investors">Investor relations</a>
+    <a class="btn nav-btn" href="#investors"><span class="long">Investor relations</span><span class="short">Investors</span></a>
   </div>
 </nav>
 
